@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box  ;
+}
+
+h1, p, h3 {
+    font-family: sans-serif;
+}
+
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #EEEEEE;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+main article {
+    margin: 20px 10px;
+    padding: 20px;
+    flex-basis: 66%;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+
+main article p {
+    margin: 10px 0px;
+}
+
+main aside {
+    flex: 0 0 28%;
+    max-width: 28%;
+}
+
+main aside .tag,
+main aside .news,
+main aside .video,
+main aside .tags {
+    font-family: sans-serif;
+    margin: 20px 10px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: left;
+}
+
+
+main .tag ul,
+main .news ol,
+main .video,
+main .tags ol {
+    margin: 5px 30px;
+}
+
+
+main aside h3 {
+    margin-top: 20px;
+}
+
+header {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    margin: 0;
+    border-bottom: none;
+}
+
+header .left .logo {
+    color: #2e7d32;
+
+}
+
+header .user {
+    font-weight: bold;
+}
+
+nav {
+    background-color: #2e7d32;
+    text-align: right;
+    height: 50px;
+    margin: 0;
+    padding: 0;
+    border-top: none;
+}
+
+nav ul {
+    vertical-align: middle;
+}
+
+nav li {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+
+nav ul li:hover {
+    background-color: #5E936C;
+}
+
+nav ul li a {
+    font-family: sans-serif;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 10px;
+}
+
+.comments {
+    font-family: sans-serif;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 50px;
+}
+
+.comments form fieldset {
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid#ccc;
+}
+
+.btn {
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #5E936C;
+}
+
+.float-end {
+    float: right;
+}
+
+footer {
+    background-color: #ffffff;
+    height: 50px;
+    line-height: 50px;
+    text-align: center;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #2e7d32;
+    color: white;
+}

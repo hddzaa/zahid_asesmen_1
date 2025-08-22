@@ -1,0 +1,110 @@
+body {
+    margin: 0;
+    background-color: #EEEEEE;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* header {
+    font-family: sans-serif;
+    background-color: #ffffff;
+    height: 75px;
+    display: flex;
+    justify-content: space-between;
+    padding: 0px 20px;
+    padding-top: 30px;
+}
+
+header .left .logo {
+    color: #2e7d32;
+
+}
+
+header .user {
+    font-weight: bold;
+}
+
+nav {
+    background-color: #2e7d32;
+    text-align: right;
+    height: 50px;
+}
+
+nav ul {
+    vertical-align: middle;
+}
+
+nav li {
+    display: inline-block;
+    vertical-align: middle;
+    margin: 0 5px;
+}
+
+nav ul li:hover {
+    background-color: #5E936C;
+}
+
+nav ul li a {
+    font-family: sans-serif;
+    color: white;
+    text-decoration: none;
+    display: inline-block;
+    height: 50px;
+    line-height: 50px;
+    padding: 0 10px;
+} */
+
+.login {
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    border-radius: 10px;
+    margin: 10px;
+    padding: 50px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+}
+
+.login form fieldset {
+    font-family: sans-serif;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #ccc;
+}
+
+.form-control {
+    font-family: sans-serif;
+    width: 350px;
+    height: 35px;
+    margin-bottom: 10px;
+}
+
+.form-control:focus {
+    background-color: #eeeeee;
+    outline-color: #2e7d32;
+}
+
+.btn {
+    height: 40px;
+    width: 100px;
+    font-weight: bold;
+    border-radius: 5px;
+    border: none;
+}
+
+.btn-primary {
+    background-color: #2e7d32;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #5E936C;
+}
+
+.float-end {
+    float: right;
+}
